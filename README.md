@@ -14,7 +14,7 @@ Cloudflare Pages (`*.pages.dev`) için sıfır kurulumlu, tek sayfalık çapraz 
 
 ### Yöntem A: Sürükle & Bırak (En Hızlı)
 1. [dash.cloudflare.com](https://dash.cloudflare.com/) → **Workers & Pages** → **Create** → **Pages** → **Upload assets**.
-2. Proje adına örneğin **`qudo`** yaz (adresin `https://qudo.pages.dev` olur; müsait değilse `qudomedia` veya `qudotr` kullanabilirsin).
+2. Proje adına örneğin **`qudomedia`** yaz (canlı adres: `https://qudomedia.pages.dev`).
 3. Bu klasörün (`qudo-website`) **içindeki** tüm dosya ve `assets/` klasörünü sürükleyip bırak.
 4. **Deploy site** butonuna tıkla — SSL ve CDN otomatik açılır, **0 TL**.
 
@@ -27,11 +27,11 @@ Cloudflare Pages (`*.pages.dev`) için sıfır kurulumlu, tek sayfalık çapraz 
 
 ## 2. Platform Bio'larına Eklenecek Akıllı Linkler
 
-Site canlıya alındıktan sonra (örnek adres `https://qudo.pages.dev` varsayılarak) her platformun bio'suna **kendi özel parametreli** linkini koy:
+Site canlıya alındıktan sonra (`https://qudomedia.pages.dev`) her platformun bio'suna **kendi özel parametreli** linkini koy:
 
-- **TikTok Bio:** `https://qudo.pages.dev/?from=tiktok`
-- **Instagram Bio:** `https://qudo.pages.dev/?from=instagram`
-- **YouTube Kanal Bağlantısı:** `https://qudo.pages.dev/?from=youtube`
+- **TikTok Bio:** `https://qudomedia.pages.dev/?from=tiktok`
+- **Instagram Bio:** `https://qudomedia.pages.dev/?from=instagram`
+- **YouTube Kanal Bağlantısı:** `https://qudomedia.pages.dev/?from=youtube`
 
 Bu sayede TikTok'tan tıklayan birine önce **YouTube ve Instagram**, YouTube'dan tıklayana önce **Instagram ve TikTok** önerilir.
 
