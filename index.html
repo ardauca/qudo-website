@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Qudo (@qudomedia) — Tüm Platformlar &amp; İletişim</title>
+  <meta name="description" content="Merak uyandıran kısa keşifler, ilginç gerçekler ve hikâyeler. Qudo'yu YouTube, Instagram ve TikTok'ta takip et, konu öner veya iş birliği için ulaş." />
+  <meta name="theme-color" content="#FEF8EA" />
+
+  <!-- Open Graph / Social Share -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="tr_TR" />
+  <meta property="og:title" content="Qudo (@qudomedia) — Tüm Platformlar" />
+  <meta property="og:description" content="Merak uyandıran kısa keşifler, ilginç gerçekler ve hikâyeler." />
+  <meta property="og:image" content="assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Qudo (@qudomedia) — Tüm Platformlar" />
+  <meta name="twitter:description" content="Merak uyandıran kısa keşifler, ilginç gerçekler ve hikâyeler." />
+  <meta name="twitter:image" content="assets/og-image.png" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/favicon.png" />
+
+  <!-- Turkish-safe Fonts (latin-ext included by Google Fonts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-bg" aria-hidden="true"></div>
+
+  <main class="container">
+    <!-- Hero / Brand Identity -->
+    <header class="hero reveal" style="--delay: 0ms;">
+      <div class="mascot-stage">
+        <span class="sparkle sparkle--gold" aria-hidden="true"></span>
+        <span class="sparkle sparkle--teal" aria-hidden="true"></span>
+        <span class="dot-accent" aria-hidden="true"></span>
+        <div class="mascot-medallion">
+          <picture>
+            <source srcset="assets/mascot-waving.webp" type="image/webp" />
+            <img
+              src="assets/mascot-waving.png"
+              alt="El sallayan Qudo baykuş maskotu"
+              class="hero-mascot"
+              width="343"
+              height="480"
+              decoding="async"
+            />
+          </picture>
+        </div>
+      </div>
+
+      <span class="handle-pill" id="brand-handle">@qudomedia</span>
+      <h1 class="brand-title" id="brand-title">Qudo</h1>
+      <p class="brand-tagline" id="brand-tagline">
+        Merak uyandıran kısa keşifler, ilginç gerçekler ve hikâyeler.
+      </p>
+    </header>
+
+    <!-- Smart Cross-Platform Links -->
+    <section class="section reveal" style="--delay: 70ms;" aria-labelledby="platforms-heading">
+      <h2 id="platforms-heading" class="sr-only">Sosyal Medya Platformları</h2>
+
+      <div id="origin-banner" class="origin-banner" hidden role="status" aria-live="polite">
+        <span class="origin-banner__dot" aria-hidden="true"></span>
+        <span id="origin-banner-text"></span>
+      </div>
+
+      <div id="platform-list" class="platform-list">
+        <!-- Populated dynamically by app.js for smart origin ordering -->
+      </div>
+
+      <noscript>
+        <div class="platform-list">
+          <a class="platform-card" href="https://www.youtube.com/@qudomedia" target="_blank" rel="noopener noreferrer">
+            <div class="platform-card__body">
+              <strong class="platform-card__name">YouTube</strong>
+              <span class="platform-card__subtitle">Shorts ve tüm seriler tek çatı altında</span>
+            </div>
+          </a>
+          <a class="platform-card" href="https://www.instagram.com/qudomedia/" target="_blank" rel="noopener noreferrer">
+            <div class="platform-card__body">
+              <strong class="platform-card__name">Instagram</strong>
+              <span class="platform-card__subtitle">Günlük Reels akışı ve yeni paylaşımlar</span>
+            </div>
+          </a>
+          <a class="platform-card" href="https://www.tiktok.com/@qudomedia" target="_blank" rel="noopener noreferrer">
+            <div class="platform-card__body">
+              <strong class="platform-card__name">TikTok</strong>
+              <span class="platform-card__subtitle">Hızlı keşifler ve yeni bölüm duyuruları</span>
+            </div>
+          </a>
+        </div>
+      </noscript>
+    </section>
+
+    <!-- Topic Suggestion Box -->
+    <section class="section card suggest-card reveal" style="--delay: 140ms;" aria-labelledby="suggest-heading">
+      <div class="suggest-header">
+        <div class="suggest-mascot-wrap" id="suggest-mascot-wrap">
+          <picture id="suggest-mascot-picture">
+            <source id="suggest-mascot-source" srcset="assets/mascot-thinking.webp" type="image/webp" />
+            <img
+              id="suggest-mascot-img"
+              src="assets/mascot-thinking.png"
+              alt="Düşünen Qudo baykuş maskotu"
+              class="suggest-mascot"
+              width="169"
+              height="280"
+              loading="lazy"
+              decoding="async"
+            />
+          </picture>
+        </div>
+        <div class="suggest-intro">
+          <span class="eyebrow">Fikir Kutusu</span>
+          <h2 id="suggest-heading" class="card-title">Sıradaki Video Ne Olsun?</h2>
+          <p class="card-desc">
+            Merak ettiğin bir konuyu, garip bir olayı veya soruyu yaz — bir sonraki bölümde inceleyelim.
+          </p>
+        </div>
+      </div>
+
+      <form id="suggest-form" class="suggest-form" novalidate>
+        <!-- Honeypot spam trap -->
+        <input
+          type="text"
+          name="_honey"
+          id="field-honey"
+          class="sr-only"
+          tabindex="-1"
+          autocomplete="off"
+          aria-hidden="true"
+        />
+
+        <div class="field-group">
+          <div class="field-label-row">
+            <label for="topic-input" class="field-label">Konu fikrin</label>
+            <span class="char-counter" id="char-counter" aria-live="off">0 / 280</span>
+          </div>
+          <textarea
+            id="topic-input"
+            name="topic"
+            class="field-input field-textarea"
+            rows="3"
+            maxlength="280"
+            placeholder="Örn: Ahtapotların neden 3 kalbi var?"
+            required
+          ></textarea>
+        </div>
+
+        <div class="field-group">
+          <label for="sender-input" class="field-label">
+            Adın veya @kullanıcıadın <span class="field-optional">(isteğe bağlı)</span>
+          </label>
+          <input
+            type="text"
+            id="sender-input"
+            name="sender"
+            class="field-input"
+            maxlength="60"
+            placeholder="Örn: @ardayilmaz"
+            autocomplete="nickname"
+          />
+        </div>
+
+        <p id="form-feedback" class="form-feedback" hidden role="alert" aria-live="polite"></p>
+
+        <button type="submit" id="submit-btn" class="btn btn-primary btn-block">
+          <span class="btn-label" id="submit-btn-label">Fikri Gönder</span>
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14" />
+            <path d="m13 6 6 6-6 6" />
+          </svg>
+        </button>
+      </form>
+
+      <div id="suggest-success" class="suggest-success" hidden role="status" aria-live="polite">
+        <p class="suggest-success__title">Harika fikir! Önerin Qudo'ya ulaştı.</p>
+        <p class="suggest-success__desc">
+          Katkın için teşekkürler — yeni bölüm planlarken mutlaka göz atacağız.
+        </p>
+        <button type="button" id="suggest-reset-btn" class="btn btn-secondary">
+          Başka bir fikir öner
+        </button>
+      </div>
+    </section>
+
+    <!-- Business & Sponsorship Card -->
+    <section class="section card collab-card reveal" style="--delay: 210ms;" aria-labelledby="collab-heading">
+      <div class="collab-top">
+        <span class="eyebrow eyebrow--gold">İş Birliği &amp; Sponsorluk</span>
+        <h2 id="collab-heading" class="card-title card-title--light">Birlikte Bir Şeyler Üretelim</h2>
+        <p class="card-desc card-desc--light">
+          Marka iş birlikleri, sponsorluklar ve projeler için doğrudan e-posta üzerinden ulaşabilirsin.
+        </p>
+      </div>
+
+      <div class="email-box">
+        <span class="email-box__label">E-posta</span>
+        <span class="email-box__address" id="business-email">thequdomedia@gmail.com</span>
+      </div>
+
+      <div class="collab-actions">
+        <button type="button" id="copy-email-btn" class="btn btn-cream">
+          <svg class="btn-icon" id="copy-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="9" y="9" width="13" height="13" rx="2.5" />
+            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+          </svg>
+          <span id="copy-email-label">Kopyala</span>
+        </button>
+        <a
+          id="mailto-btn"
+          class="btn btn-gold"
+          href="mailto:thequdomedia@gmail.com?subject=Qudo%20%C4%B0%C5%9F%20Birli%C4%9Fi%20%2F%20Sponsorluk"
+        >
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2.5" y="4.5" width="19" height="15" rx="2.5" />
+            <path d="m3.5 6.5 8.5 6.5 8.5-6.5" />
+          </svg>
+          <span>E-posta Gönder</span>
+        </a>
+      </div>
+      <span id="copy-live" class="sr-only" aria-live="polite"></span>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer reveal" style="--delay: 260ms;">
+      <p class="footer-text">&copy; 2026 Qudo &middot; @qudomedia</p>
+      <p class="footer-sub">Merak etmeye devam et.</p>
+    </footer>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
